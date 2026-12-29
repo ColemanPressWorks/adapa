@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ADAPA</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background: #0c0a09;
+    color: #e8e0d8;
+    font-family: "Garamond", "EB Garamond", "Times New Roman", serif;
+    line-height: 1.55;
+  }
+  .page {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 40px 20px 60px;
+    text-align: center;
+  }
+  .logo {
+    max-width: 640px;
+    width: 100%;
+    height: auto;
+    margin: 0 auto 28px;
+    display: block;
+  }
+  .name {
+    font-size: 1.6rem;
+    letter-spacing: 0.22em;
+    margin: 0 0 6px;
+    font-weight: normal;
+  }
+  .line {
+    font-size: 1.15rem;
+    margin: 0 0 36px;
+    letter-spacing: 0.04em;
+  }
+  .rule {
+    border: none;
+    border-top: 1px solid #8b4513;
+    margin: 0 auto 40px;
+    width: 60%;
+  }
+  .releases {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    text-align: left;
+    margin-bottom: 48px;
+  }
+  .release {
+    display: flex;
+    gap: 28px;
+    align-items: flex-start;
+  }
+  .release img {
+    width: 220px;
+    height: auto;
+    flex-shrink: 0;
+  }
+  .release h2 {
+    font-weight: normal;
+    font-size: 1.35rem;
+    margin: 0 0 8px;
+    letter-spacing: 0.03em;
+  }
+  .release p {
+    margin: 0;
+  }
+  .link {
+    margin-top: 20px;
+  }
+  .link a {
+    color: #e8e0d8;
+    text-decoration: none;
+    border-bottom: 1px solid #8b4513;
+  }
+  .link a:hover {
+    color: #c45c26;
+  }
+  @media (max-width: 700px) {
+    .release {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .release img {
+      width: 180px;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <img class="logo" src="adapa-logo.png" alt="ADAPA">
+    <p class="name">ADAPA</p>
+    <p class="line">Stone, Fire, and Old Metal</p>
+    <hr class="rule">
+    <div class="releases">
+      <div class="release">
+        <img src="march-of-the-ancients.jpg" alt="March of the Ancients">
+        <div>
+          <h2>March of the Ancients</h2>
+          <p>The first instrumental. Twin guitars carrying the advance. The old gods standing at the end of it.</p>
+        </div>
+      </div>
+      <div class="release">
+        <img src="dark-bells-of-winter.jpg" alt="Dark Bells of Winter">
+        <div>
+          <h2>Dark Bells of Winter</h2>
+          <p>Winter metal. Bells, ice, and the long dark.</p>
+        </div>
+      </div>
+    </div>
+    <div class="link">
+      <a href="https://thesynapsis.substack.com/p/the-shadows-have-taken-their-seats">The shadows have taken their seats.</a>
+    </div>
+  </div>
+</body>
+</html>
